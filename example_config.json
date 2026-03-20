@@ -1,0 +1,30 @@
+
+[
+  {
+    "name": "rest_example",
+    "type": "REST",
+    "url": "https://api.example.com/data",
+    "unit": "price",
+    "timestamp_path": "$.time",
+    "value_path": "$.value",
+    "headers": {
+      "Authorization": "Bearer token"
+    }
+  },
+  {
+    "name": "csv_example",
+    "type": "CSV",
+    "url": "https://example.com/data.csv",
+    "unit": "temperature",
+    "timestamp_path": "timestamp",
+    "value_path": "value"
+  },
+  {
+    "name": "file_example",
+    "type": "file",
+    "file_path": "./test_data.json",
+    "unit": "sensor_reading",
+    "timestamp_path": "$.ts",
+    "value_path": "$.val"
+  }
+]
